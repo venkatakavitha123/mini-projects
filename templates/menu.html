@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ATM Menu</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h2>ATM Menu</h2>
+
+        <!-- Check Balance -->
+        <form method="POST">
+            <button type="submit" name="action" value="balance">Check Balance</button>
+        </form>
+
+        <!-- Deposit -->
+        <form method="POST">
+            <input type="number" step="0.01" name="amount" placeholder="Enter Amount" required>
+            <button type="submit" name="action" value="deposit">Deposit</button>
+        </form>
+
+        <!-- Withdraw -->
+        <form method="POST">
+            <input type="number" step="0.01" name="amount" placeholder="Enter Amount" required>
+            <button type="submit" name="action" value="withdraw">Withdraw</button>
+        </form>
+
+        <p>{{ message }}</p>
+    </div>
+</body>
+</html>
